@@ -9,6 +9,8 @@ public class MenuAreas {
         System.out.println("2 - Calcular área de un círculo");
         System.out.println("3 - Calcular área de un cono");
         System.out.println("4 - Calcular área de un cilindro");
+        System.out.println("5 - Calcular volumen de una esfera");
+        System.out.println("6 - Salir del programa");
         System.out.print("Seleccione una opción: ");
 
         int opcion = sc.nextInt();
@@ -58,6 +60,19 @@ public class MenuAreas {
 
                 double areaCil = 2 * Math.PI * rc * (rc + h);
                 System.out.println("El área del cilindro es: " + areaCil);
+                break;
+
+            case 5:
+                System.out.println("Calcular volumen de una esfera");
+                System.out.print("Introduce el radio: ");
+                double re = sc.nextDouble();
+
+                double volumenEsfera = (4.0 / 3.0) * Math.PI * Math.pow(re, 3);
+                System.out.println("El volumen de la esfera es: " + volumenEsfera);
+                break;
+
+            case 6:
+                System.out.println("Saliendo del programa...");
                 break;
 
             default:
