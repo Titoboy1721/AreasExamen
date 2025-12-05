@@ -50,6 +50,14 @@ public class MenuAreas {
 
             case 4:
                 System.out.println("Calcular área de un cilindro");
+                System.out.print("Introduce el radio: ");
+                double rc = sc.nextDouble();
+
+                System.out.print("Introduce la altura: ");
+                double h = sc.nextDouble();
+
+                double areaCil = 2 * Math.PI * rc * (rc + h);
+                System.out.println("El área del cilindro es: " + areaCil);
                 break;
 
             default:
