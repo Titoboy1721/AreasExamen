@@ -14,12 +14,26 @@ public class MenuAreas {
         int opcion = sc.nextInt();
 
         switch (opcion) {
+
             case 1:
                 System.out.println("Calcular área de un triángulo");
+                System.out.print("Introduce la base: ");
+                double base = sc.nextDouble();
+
+                System.out.print("Introduce la altura: ");
+                double altura = sc.nextDouble();
+
+                double areaTri = (base * altura) / 2;
+                System.out.println("El área del triángulo es: " + areaTri);
                 break;
 
             case 2:
                 System.out.println("Calcular área de un círculo");
+                System.out.print("Introduce el radio: ");
+                double radio = sc.nextDouble();
+
+                double areaCir = Math.PI * radio * radio;
+                System.out.println("El área del círculo es: " + areaCir);
                 break;
 
             case 3:
