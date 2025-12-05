@@ -38,6 +38,14 @@ public class MenuAreas {
 
             case 3:
                 System.out.println("Calcular área de un cono");
+                System.out.print("Introduce el radio: ");
+                double r = sc.nextDouble();
+
+                System.out.print("Introduce la generatriz: ");
+                double g = sc.nextDouble();
+
+                double areaCono = Math.PI * r * (r + g);
+                System.out.println("El área del cono es: " + areaCono);
                 break;
 
             case 4:
